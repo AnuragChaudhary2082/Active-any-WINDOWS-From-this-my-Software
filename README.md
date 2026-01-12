@@ -1,0 +1,1 @@
+# Active-any-WINDOWS-From-this-my-Software
